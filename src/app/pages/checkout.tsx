@@ -81,7 +81,7 @@ export default function Checkout() {
                     <Input
                       id="phone"
                       type="tel"
-                      placeholder="(555) 123-4567"
+                      placeholder="+250 7800 000 00"
                       required
                     />
                   </div>
