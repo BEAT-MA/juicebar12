@@ -6,7 +6,7 @@
  */
 
 import { useParams, Link, useNavigate } from 'react-router';
-import { ArrowLeft, ShoppingCart, Star, Leaf, Heart, Share2 } from 'lucide-react';
+import { ArrowLeft, ShoppingCart, Star, Leaf, Heart, Share2, Zap } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Badge } from '../components/ui/badge';
 import { Card, CardContent } from '../components/ui/card';
@@ -128,7 +128,8 @@ export default function ProductDetail() {
                   100% Organic
                 </Badge>
                 <Badge variant="outline" className="text-sm">
-                  ⚡ {product.calories} calories
+                  <Zap className="w-4 h-4 mr-1 text-amber-500" />
+                  {product.calories} calories
                 </Badge>
                 <Badge variant="outline" className="text-sm">
                   {product.inStock ? `${product.stockQuantity} in stock` : 'Out of stock'}

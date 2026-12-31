@@ -47,7 +47,7 @@ const testimonials = [
     role: 'Fitness Enthusiast',
     rating: 5,
     text: 'The best cold-pressed juices I\'ve ever tasted! The Green Detox has become my daily essential. Fresh, organic, and delivered right to my door.',
-    avatar: '👩‍💼',
+    avatar: 'SJ',
   },
   {
     id: 2,
@@ -55,7 +55,7 @@ const testimonials = [
     role: 'Wellness Coach',
     rating: 5,
     text: 'I recommend JuiceBar to all my clients. The quality is outstanding, and you can really taste the difference. The Berry Blast is incredible!',
-    avatar: '👨‍⚕️',
+    avatar: 'MC',
   },
   {
     id: 3,
@@ -63,7 +63,7 @@ const testimonials = [
     role: 'Yoga Instructor',
     rating: 5,
     text: 'Love the variety and nutritional information provided. It\'s so convenient to have healthy, organic juices delivered fresh. Game changer for my morning routine!',
-    avatar: '🧘‍♀️',
+    avatar: 'ED',
   },
 ];
 
@@ -170,7 +170,10 @@ export default function Home() {
                 <p className="text-sm text-gray-600 mt-1">Organic</p>
               </div>
               <div>
-                <p className="text-4xl font-bold text-green-600">4.9★</p>
+                <p className="text-4xl font-bold text-green-600 flex items-center justify-center gap-1">
+                  4.9
+                  <Star className="w-6 h-6 fill-yellow-400 text-yellow-400" />
+                </p>
                 <p className="text-sm text-gray-600 mt-1">Average Rating</p>
               </div>
             </div>
@@ -276,7 +279,9 @@ export default function Home() {
                     </div>
                     <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
                     <div className="flex items-center gap-3">
-                      <div className="text-4xl">{testimonial.avatar}</div>
+                      <div className="w-12 h-12 rounded-full bg-gradient-to-br from-green-100 to-emerald-100 flex items-center justify-center text-sm font-semibold text-green-700 shrink-0">
+                        {testimonial.avatar}
+                      </div>
                       <div>
                         <p className="font-semibold text-gray-900">{testimonial.name}</p>
                         <p className="text-sm text-gray-600">{testimonial.role}</p>

@@ -6,6 +6,7 @@
  */
 
 import { Link } from 'react-router';
+import { Facebook, Instagram, Twitter, Mail, Phone, MapPin } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -27,14 +28,14 @@ export function Footer() {
               We source only the finest organic produce from local farms.
             </p>
             <div className="flex gap-4">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-gray-800 hover:bg-green-600 rounded-full flex items-center justify-center cursor-pointer transition-colors">
-                <span>📘</span>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="JuiceBar on Facebook" className="w-10 h-10 bg-gray-800 hover:bg-green-600 rounded-full flex items-center justify-center cursor-pointer transition-colors">
+                <Facebook className="w-4 h-4" />
               </a>
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-gray-800 hover:bg-green-600 rounded-full flex items-center justify-center cursor-pointer transition-colors">
-                <span>📷</span>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="JuiceBar on Instagram" className="w-10 h-10 bg-gray-800 hover:bg-green-600 rounded-full flex items-center justify-center cursor-pointer transition-colors">
+                <Instagram className="w-4 h-4" />
               </a>
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-gray-800 hover:bg-green-600 rounded-full flex items-center justify-center cursor-pointer transition-colors">
-                <span>🐦</span>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="JuiceBar on Twitter" className="w-10 h-10 bg-gray-800 hover:bg-green-600 rounded-full flex items-center justify-center cursor-pointer transition-colors">
+                <Twitter className="w-4 h-4" />
               </a>
             </div>
           </div>
@@ -46,7 +47,6 @@ export function Footer() {
               <li><Link to="/shop" className="hover:text-green-400 transition-colors">Shop</Link></li>
               <li><Link to="/about" className="hover:text-green-400 transition-colors">About Us</Link></li>
               <li><Link to="/contact" className="hover:text-green-400 transition-colors">Contact</Link></li>
-              <li><Link to="/admin" className="hover:text-green-400 transition-colors">Admin</Link></li>
             </ul>
           </div>
           
@@ -64,9 +64,9 @@ export function Footer() {
           <div>
             <h3 className="font-semibold text-lg mb-4">Contact</h3>
             <ul className="space-y-3 text-gray-400">
-              <li>📧 hello@juicebar.com</li>
-              <li>📱 (555) 123-4567</li>
-              <li>📍 123 Fresh Street<br/>San Francisco, CA 94102</li>
+              <li className="flex items-start gap-2"><Mail className="w-4 h-4 mt-0.5 shrink-0" /><span>hello@juicebar.com</span></li>
+              <li className="flex items-start gap-2"><Phone className="w-4 h-4 mt-0.5 shrink-0" /><span>(555) 123-4567</span></li>
+              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /><span>123 Fresh Street<br/>San Francisco, CA 94102</span></li>
               <li className="pt-2 text-sm">
                 <span className="text-white font-medium">Hours:</span><br/>
                 Mon-Fri: 7am - 8pm<br/>

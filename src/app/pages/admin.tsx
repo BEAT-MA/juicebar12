@@ -12,7 +12,7 @@
  */
 
 import { useState } from 'react';
-import { Plus, Edit, Trash2, Save, X } from 'lucide-react';
+import { Plus, Edit, Trash2, Save, X, Star } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
 import { Input } from '../components/ui/input';
@@ -340,7 +340,7 @@ export default function Admin() {
                       <span>Price: ${product.price}</span>
                       <span>Category: {product.category}</span>
                       <span>Stock: {product.stockQuantity}</span>
-                      <span>Rating: {product.rating}★</span>
+                      <span className="flex items-center gap-1">Rating: {product.rating}<Star className="w-3 h-3 fill-yellow-400 text-yellow-400" /></span>
                     </div>
                   </div>
 

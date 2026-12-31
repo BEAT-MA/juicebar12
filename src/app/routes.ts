@@ -1,21 +1,26 @@
 /**
  * ROUTES CONFIGURATION
- * 
+ *
  * This file defines all routes for the application.
  * Add new routes here if you want to create additional pages.
+ *
+ * Pages are lazy-loaded so each route is code-split into its own
+ * chunk and the initial bundle stays small.
  */
 
+import { lazy } from 'react';
 import { createBrowserRouter } from 'react-router';
 import Root from './pages/root';
-import Home from './pages/home';
-import Shop from './pages/shop';
-import ProductDetail from './pages/product-detail';
-import CartPage from './pages/cart-page';
-import Checkout from './pages/checkout';
-import About from './pages/about';
-import Contact from './pages/contact';
-import Admin from './pages/admin';
-import NotFound from './pages/not-found';
+
+const Home = lazy(() => import('./pages/home'));
+const Shop = lazy(() => import('./pages/shop'));
+const ProductDetail = lazy(() => import('./pages/product-detail'));
+const CartPage = lazy(() => import('./pages/cart-page'));
+const Checkout = lazy(() => import('./pages/checkout'));
+const About = lazy(() => import('./pages/about'));
+const Contact = lazy(() => import('./pages/contact'));
+const Admin = lazy(() => import('./pages/admin'));
+const NotFound = lazy(() => import('./pages/not-found'));
 
 export const router = createBrowserRouter([
   {

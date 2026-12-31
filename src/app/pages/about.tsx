@@ -4,7 +4,7 @@
  * Information about JuiceBar - company story, values, and mission.
  */
 
-import { Leaf, Heart, Users, Award } from 'lucide-react';
+import { Leaf, Heart, Users, Award, Star } from 'lucide-react';
 import { Card, CardContent } from '../components/ui/card';
 import { motion } from 'motion/react';
 
@@ -159,7 +159,10 @@ export default function About() {
               transition={{ delay: 0.3 }}
               className="text-center"
             >
-              <p className="text-5xl font-bold text-green-600 mb-2">4.9★</p>
+              <p className="text-5xl font-bold text-green-600 mb-2 flex items-center justify-center gap-1">
+                4.9
+                <Star className="w-7 h-7 fill-yellow-400 text-yellow-400" />
+              </p>
               <p className="text-gray-600">Average Rating</p>
             </motion.div>
           </div>

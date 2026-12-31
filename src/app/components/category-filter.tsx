@@ -3,12 +3,13 @@
  */
 
 import { motion } from 'motion/react';
+import type { LucideIcon } from 'lucide-react';
 import { Button } from './ui/button';
 
 interface Category {
   id: string;
   name: string;
-  icon: string;
+  icon: LucideIcon;
 }
 
 interface CategoryFilterProps {
@@ -36,7 +37,7 @@ export function CategoryFilter({ categories, activeCategory, onCategoryChange }:
                 : 'hover:border-green-600 hover:text-green-600'
             }`}
           >
-            <span className="mr-2 text-lg">{category.icon}</span>
+            <category.icon className="w-4 h-4 mr-2" />
             {category.name}
           </Button>
         </motion.div>

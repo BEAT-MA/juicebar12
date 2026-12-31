@@ -7,6 +7,7 @@
 
 import { useState, useMemo } from 'react';
 import { motion } from 'motion/react';
+import { CupSoda, Citrus, Leaf, Grape, Palmtree, Zap, type LucideIcon } from 'lucide-react';
 import { ProductCard } from '../components/product-card';
 import { CategoryFilter } from '../components/category-filter';
 import { SearchBar } from '../components/search-bar';
@@ -14,13 +15,13 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '.
 import { useStore } from '../context/store-context';
 import { toast } from 'sonner';
 
-const categories = [
-  { id: 'all', name: 'All Juices', icon: '🥤' },
-  { id: 'citrus', name: 'Citrus', icon: '🍊' },
-  { id: 'green', name: 'Green', icon: '🥬' },
-  { id: 'berry', name: 'Berry', icon: '🫐' },
-  { id: 'tropical', name: 'Tropical', icon: '🥭' },
-  { id: 'energy', name: 'Energy', icon: '⚡' },
+const categories: { id: string; name: string; icon: LucideIcon }[] = [
+  { id: 'all', name: 'All Juices', icon: CupSoda },
+  { id: 'citrus', name: 'Citrus', icon: Citrus },
+  { id: 'green', name: 'Green', icon: Leaf },
+  { id: 'berry', name: 'Berry', icon: Grape },
+  { id: 'tropical', name: 'Tropical', icon: Palmtree },
+  { id: 'energy', name: 'Energy', icon: Zap },
 ];
 
 export default function Shop() {
