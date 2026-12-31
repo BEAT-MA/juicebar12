@@ -65,8 +65,8 @@ export function Footer() {
             <h3 className="font-semibold text-lg mb-4">Contact</h3>
             <ul className="space-y-3 text-gray-400">
               <li className="flex items-start gap-2"><Mail className="w-4 h-4 mt-0.5 shrink-0" /><span>hello@juicebar.com</span></li>
-              <li className="flex items-start gap-2"><Phone className="w-4 h-4 mt-0.5 shrink-0" /><span>(555) 123-4567</span></li>
-              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /><span>123 Fresh Street<br/>San Francisco, CA 94102</span></li>
+              <li className="flex items-start gap-2"><Phone className="w-4 h-4 mt-0.5 shrink-0" /><span>+250 7800 000 00</span></li>
+              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /><span>Kimirinko<br/>Kigali, Rwanda</span></li>
               <li className="pt-2 text-sm">
                 <span className="text-white font-medium">Hours:</span><br/>
                 Mon-Fri: 7am - 8pm<br/>

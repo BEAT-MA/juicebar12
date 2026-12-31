@@ -79,8 +79,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Phone</h3>
-                    <p className="text-gray-600">(555) 123-4567</p>
-                    <p className="text-sm text-gray-500">Mon-Fri, 7am-8pm PST</p>
+                    <p className="text-gray-600">+250 7800 000 00</p>
+                    <p className="text-sm text-gray-500">Mon-Fri, 7am-8pm CAT</p>
                   </div>
                 </div>
               </CardContent>
@@ -96,8 +96,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Location</h3>
-                    <p className="text-gray-600">123 Fresh Street</p>
-                    <p className="text-gray-600">San Francisco, CA 94102</p>
+                    <p className="text-gray-600">Kimirinko</p>
+                    <p className="text-gray-600">Kigali, Rwanda</p>
                   </div>
                 </div>
               </CardContent>
